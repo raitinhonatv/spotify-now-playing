@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="495" height="120" viewBox="0 0 495 120" role="img" aria-label="Spotify: Nada por enquanto - Volte mais tarde">
+  <style>
+    .fundo { fill: #121212; }
+    .rotulo { font: 600 11px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #1DB954; letter-spacing: 1px; text-transform: uppercase; }
+    .titulo { font: 700 18px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .artista { font: 400 14px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #b3b3b3; }
+    .b { fill: #1DB954; transform-box: fill-box; transform-origin: bottom; animation: eq 0.9s ease-in-out infinite; }
+    @keyframes eq { 0%,100% { transform: scaleY(0.25); } 50% { transform: scaleY(1); } }
+  </style>
+  <rect class="fundo" width="495" height="120" rx="12"/>
+  <image x="16" y="16" width="88" height="88" xlink:href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMzMzIi8+PC9zdmc+" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiBmaWxsPSIjMzMzIi8+PC9zdmc+"/>
+  <text class="rotulo" x="122" y="36">Spotify</text>
+  <text class="titulo" x="122" y="64">Nada por enquanto</text>
+  <text class="artista" x="122" y="88">Volte mais tarde</text>
+  
+</svg>
